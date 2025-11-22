@@ -1,0 +1,18 @@
+# Dependencias de Node.js
+node_modules/
+package-lock.json
+
+# Variables de entorno (contiene credenciales sensibles)
+.env
+
+# Archivos CSV temporales generados durante la migración
+temp/*.csv
+
+# Logs del sistema
+*.log
+npm-debug.log*
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
